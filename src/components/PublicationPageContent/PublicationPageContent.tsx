@@ -371,16 +371,16 @@ export default function PublicationPageContent({
                     </p>
                   )}
 
-                  {publicationUrl && (
-                    <Link
-                      href={publicationUrl}
+                  {(publicationUrl || externalLink) && (
+                    <a
+                      href={publicationUrl || externalLink || '#'}
                       className={styles.readMore}
+                      target={externalLink && !publicationUrl ? '_blank' : undefined}
+                      rel={externalLink && !publicationUrl ? 'noopener noreferrer' : undefined}
                     >
-                      {locale === 'uk'
-                        ? 'Читати статтю'
-                        : 'Read article'}
+                      {locale === 'uk' ? 'Читати статтю' : 'Read article'}
                       {' →'}
-                    </Link>
+                    </a>
                   )}
                 </div>
               </li>
