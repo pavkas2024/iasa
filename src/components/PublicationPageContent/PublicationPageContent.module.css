@@ -246,6 +246,7 @@
   line-height: 1.7;
   color: var(--dark-gray);
   overflow-wrap: anywhere;
+  white-space: pre-line;
 }
 
 /* Посилання на повну статтю */

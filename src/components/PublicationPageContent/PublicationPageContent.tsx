@@ -77,19 +77,20 @@ function getYouTubeThumbnail(
 }
 
 // Скорочений опис статті
+
 function getShortDescription(description?: string): string {
   if (!description) return '';
 
-  const paragraph = description
-    .split(/\n\s*\n/)[0]
-    .trim();
+  const text = description.trim();
+  const maxLength = 800;
 
-  if (paragraph.length <= 240) {
-    return paragraph;
+  if (text.length <= maxLength) {
+    return text;
   }
 
-  return `${paragraph.slice(0, 240).trimEnd()}…`;
+  return `${text.slice(0, maxLength).trimEnd()}…`;
 }
+
 
 export default function PublicationPageContent({
   publications,
