@@ -30,7 +30,7 @@ export default function SsaiPageContent({
   const [archivePage, setArchivePage] = useState(1);
   const [selectedPhoto, setSelectedPhoto] = useState<string | null>(null);
 
-  const itemsPerPage = 5;
+  const itemsPerPage = 2;
 
   const labels =
     locale === "uk"
